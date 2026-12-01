@@ -1,0 +1,69 @@
+{
+  "dataset": "Qwen-Bailian Anonymous Dataset",
+  "license": "Apache-2.0",
+  "retrieved_date": "2026-09-01",
+  "source_ref": "5f7439c51ec248a0c585f7d90a41a6f57773b912",
+  "timestamp_semantics": "seconds since the start of each two-hour trace",
+  "files": [
+    {
+      "file": "qwen_traceA_blksz_16.jsonl",
+      "scenario": "to_c",
+      "bytes": 56354493,
+      "rows": 43058,
+      "timestamp_min": 0.0,
+      "timestamp_max": 7199.464
+    },
+    {
+      "file": "qwen_traceB_blksz_16.jsonl",
+      "scenario": "to_b",
+      "bytes": 96209982,
+      "rows": 172800,
+      "timestamp_min": 0.0,
+      "timestamp_max": 7199.97
+    },
+    {
+      "file": "qwen_thinking_blksz_16.jsonl",
+      "scenario": "thinking",
+      "bytes": 27901454,
+      "rows": 10812,
+      "timestamp_min": 0.0,
+      "timestamp_max": 7191.734
+    },
+    {
+      "file": "qwen_coder_blksz_16.jsonl",
+      "scenario": "coder",
+      "bytes": 132054902,
+      "rows": 43011,
+      "timestamp_min": 0.0,
+      "timestamp_max": 7198.879
+    },
+    {
+      "scenario": "prediction",
+      "source_scenarios": [
+        "to_c",
+        "to_b",
+        "thinking",
+        "coder"
+      ],
+      "file": "qwen_prediction.jsonl.gz",
+      "rows": 98307,
+      "bytes": 2918301,
+      "timestamp_min": 0.0,
+      "timestamp_max": 7199.97
+    },
+    {
+      "scenario": "prediction_128k",
+      "source_scenarios": [
+        "to_c",
+        "to_b",
+        "thinking",
+        "coder"
+      ],
+      "file": "qwen_prediction_128k.jsonl.gz",
+      "rows": 21634,
+      "bytes": 664217,
+      "timestamp_min": 0.0,
+      "timestamp_max": 7199.652
+    }
+  ]
+}

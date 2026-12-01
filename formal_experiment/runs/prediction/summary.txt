@@ -1,0 +1,8 @@
+Experiment: prediction-r3-mixed-5700-20261130-01-retry1; 1 tasks; 4 policy runs.
+Times are in seconds on the replay clock recorded in run_meta.json.
+
+task | policy | average latency | mean TTFT | P99 latency | clearance | output tokens/s
+prediction | cmu | 17.786693 | 4.716351 | 226.702457 | 6425.248942 | 1380.272746
+prediction | svf_oracle | 19.268495 | 6.222853 | 245.163266 | 6450.460828 | 1374.877894
+prediction | mc_sf_oracle | 20.556600 | 6.958079 | 258.573326 | 6438.347827 | 1377.464567
+prediction | vllm_default | 156.034989 | 143.388413 | 533.507273 | 6210.981493 | 1427.889619

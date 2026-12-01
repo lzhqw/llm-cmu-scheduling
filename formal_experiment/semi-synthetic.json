@@ -1,0 +1,138 @@
+{
+  "run_id": "semi-r1-formal-5700-20261130-01",
+  "reference_scenario": "to_b",
+  "engine": {
+    "block_size": 64,
+    "num_gpu_blocks_override": 5700,
+    "dtype": "auto",
+    "gpu_memory_utilization": 0.9,
+    "max_model_len": 131072,
+    "max_num_batched_tokens": 32768,
+    "prefill_chunk_tokens": 2048,
+    "max_num_seqs": 8192,
+    "model": "./Model/Llama-3.1-8B-Instruct",
+    "seed": 0
+  },
+  "tasks": [
+    {
+      "id": "seed-11",
+      "workload": "synthetic",
+      "scenario": "to_b",
+      "synthetic_seed": 11,
+      "policies": [
+        "svf_oracle",
+        "cmu",
+        "mc_sf_oracle",
+        "wait_fractional_paced_safe",
+        "vllm_default"
+      ]
+    },
+    {
+      "id": "seed-17",
+      "workload": "synthetic",
+      "scenario": "to_b",
+      "synthetic_seed": 17,
+      "policies": [
+        "vllm_default",
+        "wait_fractional_paced_safe",
+        "mc_sf_oracle",
+        "cmu",
+        "svf_oracle"
+      ]
+    },
+    {
+      "id": "seed-23",
+      "workload": "synthetic",
+      "scenario": "to_b",
+      "synthetic_seed": 23,
+      "policies": [
+        "cmu",
+        "mc_sf_oracle",
+        "wait_fractional_paced_safe",
+        "vllm_default",
+        "svf_oracle"
+      ]
+    },
+    {
+      "id": "seed-29",
+      "workload": "synthetic",
+      "scenario": "to_b",
+      "synthetic_seed": 29,
+      "policies": [
+        "svf_oracle",
+        "vllm_default",
+        "wait_fractional_paced_safe",
+        "mc_sf_oracle",
+        "cmu"
+      ]
+    },
+    {
+      "id": "seed-31",
+      "workload": "synthetic",
+      "scenario": "to_b",
+      "synthetic_seed": 31,
+      "policies": [
+        "mc_sf_oracle",
+        "wait_fractional_paced_safe",
+        "vllm_default",
+        "svf_oracle",
+        "cmu"
+      ]
+    },
+    {
+      "id": "seed-37",
+      "workload": "synthetic",
+      "scenario": "to_b",
+      "synthetic_seed": 37,
+      "policies": [
+        "cmu",
+        "svf_oracle",
+        "vllm_default",
+        "wait_fractional_paced_safe",
+        "mc_sf_oracle"
+      ]
+    },
+    {
+      "id": "seed-43",
+      "workload": "synthetic",
+      "scenario": "to_b",
+      "synthetic_seed": 43,
+      "policies": [
+        "mc_sf_oracle",
+        "wait_fractional_paced_safe",
+        "vllm_default",
+        "svf_oracle",
+        "cmu"
+      ]
+    },
+    {
+      "id": "seed-47",
+      "workload": "synthetic",
+      "scenario": "to_b",
+      "synthetic_seed": 47,
+      "policies": [
+        "cmu",
+        "svf_oracle",
+        "vllm_default",
+        "wait_fractional_paced_safe",
+        "mc_sf_oracle"
+      ]
+    }
+  ],
+  "preparation": {
+    "gmm": {
+      "n_components": 16,
+      "random_state": 0,
+      "n_init": 3,
+      "max_iter": 300,
+      "tol": 0.001,
+      "reg_covar": 1e-06
+    },
+    "prompt_seed": 4001,
+    "trace_bin_seconds": 30.0,
+    "target_rho": 0.95,
+    "wait_window_seconds": 600.0,
+    "wait_iteration_time_seconds": null,
+    "wait_initial_iteration_time_seconds": null
+  }
+}

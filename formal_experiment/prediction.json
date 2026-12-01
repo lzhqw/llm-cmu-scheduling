@@ -1,0 +1,33 @@
+{
+  "run_id": "prediction-r3-mixed-5700-20261130-01-retry1",
+  "reference_scenario": "prediction_128k",
+  "engine": {
+    "block_size": 64,
+    "num_gpu_blocks_override": 5700,
+    "dtype": "auto",
+    "gpu_memory_utilization": 0.9,
+    "max_model_len": 131072,
+    "max_num_batched_tokens": 32768,
+    "prefill_chunk_tokens": 2048,
+    "max_num_seqs": 8192,
+    "model": "./Model/Llama-3.1-8B-Instruct",
+    "seed": 0
+  },
+  "tasks": [
+    {
+      "id": "prediction",
+      "scenario": "prediction_128k",
+      "workload": "original",
+      "policies": [
+        "cmu",
+        "svf_oracle",
+        "mc_sf_oracle",
+        "vllm_default"
+      ]
+    }
+  ],
+  "preparation": {
+    "prompt_seed": 42,
+    "target_rho": 0.95
+  }
+}
